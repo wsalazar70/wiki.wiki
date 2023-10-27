@@ -24,4 +24,4 @@
 
 Abrir otra terminal y en la misma ubicación donde creó el archivo ejecutar:
 
-curl -H "Content-Type: application/yaml" -X PUT --data-binary @<name>.yaml http://127.0.0.1:8001/api/v1/namespaces/<name>/finalize 
+        curl -H "Content-Type: application/yaml" -X PUT --data-binary @<name>.yaml http://127.0.0.1:8001/api/v1/namespaces/<name>/finalize 
