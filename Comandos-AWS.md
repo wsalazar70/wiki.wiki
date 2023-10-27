@@ -1,5 +1,5 @@
-# LISTAR STACK CLOUDFORMATION
-	aws cloudformation list-stacks | grep -i StackName| grep -i imperva
+# LISTAR STACK CLOUDFORMATION FILTRO POR NOMBRE DEL STACK
+	aws cloudformation list-stacks | grep -i StackName| grep -i <NAME>
 
 # LISTAR DATOS ACCOUNTNAME - STACKNAME
 	A=$(aws cloudformation list-stacks --stack-status-filter CREATE_COMPLETE | grep -i StackName | grep -i imperva);B=$(aws iam list-account-aliases | grep bco) ; echo "$B - $A"
